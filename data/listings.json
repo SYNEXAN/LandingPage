@@ -1,0 +1,134 @@
+[
+  {
+    "id": "sl-1pn-01",
+    "code": "A-1204",
+    "name": "Căn hộ 1PN+ Signature River",
+    "category": "1PN",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 56,
+    "priceVnd": 6800000000,
+    "priceDisplay": "6,8 tỷ",
+    "floor": "Tầng 12 - Tháp Aura",
+    "view": "Sông Sài Gòn & Công viên trung tâm",
+    "direction": "Đông Nam",
+    "status": "Đang mở bán",
+    "highlight": "Phù hợp chuyên gia & đầu tư cho thuê 28–35 triệu/tháng",
+    "image": "/images/interior-penthouse.jpg",
+    "features": [
+      "Ban công kính tràn viền 4,2m",
+      "Bàn giao nội thất bếp Bosch & thiết bị vệ sinh Duravit",
+      "Khóa thông minh Smart Home tích hợp FaceID"
+    ]
+  },
+  {
+    "id": "sl-2pn-01",
+    "code": "A-1806",
+    "name": "Căn hộ 2PN Panorama Thủ Thiêm",
+    "category": "2PN",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 88,
+    "priceVnd": 11200000000,
+    "priceDisplay": "11,2 tỷ",
+    "floor": "Tầng 18 - Tháp Aura",
+    "view": "Trực diện Cầu Ba Son & Quận 1",
+    "direction": "Đông Bắc",
+    "status": "Giỏ hàng đẹp",
+    "highlight": "Thiết kế căn góc 2 mặt thoáng, đón trọn ánh sáng tự nhiên",
+    "image": "/images/interior-penthouse.jpg",
+    "features": [
+      "Phòng khách nối liền logia rộng 9m²",
+      "Phòng ngủ Master có khu vực Walk-in Closet",
+      "Kính hộp Low-E 3 lớp chống tia UV & cách âm tuyệt đối"
+    ]
+  },
+  {
+    "id": "sl-2pn-02",
+    "code": "B-2102",
+    "name": "Căn hộ 2PN Garden Sky",
+    "category": "2PN",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 94,
+    "priceVnd": 12400000000,
+    "priceDisplay": "12,4 tỷ",
+    "floor": "Tầng 21 - Tháp Solis",
+    "view": "Hồ bơi vô cực & Landmark 81",
+    "direction": "Đông Nam",
+    "status": "Đang mở bán",
+    "highlight": "Tặng gói hoàn thiện nội thất trị giá 350 triệu đồng",
+    "image": "/images/amenity-pool.jpg",
+    "features": [
+      "Sảnh thang máy riêng biệt chỉ 4 căn/sàn",
+      "Bếp đảo đá Marble tự nhiên nhập khẩu Ý",
+      "Hệ thống điều hòa trung tâm âm trần Daikin"
+    ]
+  },
+  {
+    "id": "sl-3pn-01",
+    "code": "B-2801",
+    "name": "Căn hộ 3PN Grand Riverside",
+    "category": "3PN",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 135,
+    "priceVnd": 18900000000,
+    "priceDisplay": "18,9 tỷ",
+    "floor": "Tầng 28 - Tháp Solis",
+    "view": "Toàn cảnh Sông Sài Gòn 270°",
+    "direction": "Đông Nam",
+    "status": "Số lượng giới hạn",
+    "highlight": "Thang máy riêng lên tận cửa nhà, đặc quyền đỗ xe định danh",
+    "image": "/images/hero-saigon.jpg",
+    "features": [
+      "Thang máy riêng (Private Lift) 1 căn/thang",
+      "2 gian bếp tách biệt: bếp ướt và bếp khô",
+      "Bồn tắm nằm view trực diện trung tâm Quận 1"
+    ]
+  },
+  {
+    "id": "sl-ph-01",
+    "code": "PH-3901",
+    "name": "Sky Penthouse Duplex Độc Bản",
+    "category": "Penthouse",
+    "bedrooms": 4,
+    "bathrooms": 5,
+    "area": 285,
+    "priceVnd": 46500000000,
+    "priceDisplay": "46,5 tỷ",
+    "floor": "Tầng 39–40 - Tháp Solis",
+    "view": "360° Toàn cảnh TP.HCM & Sông Sài Gòn",
+    "direction": "Đông Nam - Tây Nam",
+    "status": "Chỉ còn 2 căn",
+    "highlight": "Sân vườn trên không 65m² & hồ sục Jacuzzi riêng biệt",
+    "image": "/images/interior-penthouse.jpg",
+    "features": [
+      "Trần thông tầng cao 6,8m sang trọng bậc nhất",
+      "Hồ Jacuzzi ngoài trời & khu BBQ sân vườn riêng",
+      "Tặng 2 chỗ đỗ xe VIP & thẻ thành viên bến du thuyền"
+    ]
+  },
+  {
+    "id": "sl-sh-01",
+    "code": "SH-0108",
+    "name": "Shophouse Thương Mại Đại Lộ",
+    "category": "Shophouse",
+    "bedrooms": 0,
+    "bathrooms": 2,
+    "area": 168,
+    "priceVnd": 29800000000,
+    "priceDisplay": "29,8 tỷ",
+    "floor": "Khối đế Tầng 1–2",
+    "view": "Mặt tiền Đại lộ Vòng Cung Thủ Thiêm",
+    "direction": "Tây Nam",
+    "status": "Đang mở bán",
+    "highlight": "Mặt tiền rộng 8m, lưu lượng khách vãng lai & cư dân thượng lưu lớn",
+    "image": "/images/masterplan-riverside.jpg",
+    "features": [
+      "Kết cấu 2 tầng trần cao 9m tối ưu kinh doanh F&B/Showroom",
+      "Vỉa hè rộng 6m kết nối trực tiếp công viên ven sông",
+      "Cam kết hỗ trợ khai thác cho thuê 2 năm đầu"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "name": "saigon-lumiere-landing-page",
+  "version": "1.0.0",
+  "description": "Landing page bất động sản hạng sang tại TP.HCM (The Saigon Lumière - Thủ Thiêm) xây dựng bằng Node.js & Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "real-estate",
+    "landing-page",
+    "nodejs",
+    "express",
+    "hcmc",
+    "bat-dong-san"
+  ],
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
