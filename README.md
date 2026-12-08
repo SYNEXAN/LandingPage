@@ -1,6 +1,7 @@
 # The Saigon Lumière — Landing Page Bất Động Sản TP.HCM (Node.js)
 
 Landing page giới thiệu dự án bất động sản hạng sang tại **Khu đô thị mới Thủ Thiêm, TP. Hồ Chí Minh**, xây dựng bằng **Node.js + Express**.
+<img width="1902" height="946" alt="landingSG" src="https://github.com/user-attachments/assets/fc04a2c7-97c4-40e5-93f1-fbd62fa7e2b2" />
 
 ## Tính năng chính
 - Giao diện chuẩn Editorial Luxury (tối ưu cho cả Desktop và Mobile).
