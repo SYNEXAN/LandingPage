@@ -890,8 +890,10 @@ a {
 
 .range-header {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
+  gap: 4px 12px;
   font-size: 0.9rem;
 }
 
@@ -954,9 +956,10 @@ input[type='range'] {
 
 .summary-row {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   font-size: 0.9rem;
-  gap: 12px;
+  gap: 4px 12px;
 }
 
 .summary-row span {
@@ -1248,6 +1251,116 @@ input[type='range'] {
 .reveal.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Typography: tránh ngắt dòng xấu, mất ngữ nghĩa */
+h1,
+h2,
+h3,
+h4,
+.section-title,
+.unit-title,
+.spec-value,
+.metric-label,
+.badge-txt,
+.pill-card strong,
+.pill-card span,
+.connect-detail strong,
+.map-caption strong,
+.map-caption span,
+.direct-box strong,
+.section-tag,
+.hero-eyebrow span {
+  text-wrap: balance;
+}
+
+p,
+li,
+.section-sub,
+.section-lead,
+.hero-desc,
+.unit-highlight {
+  text-wrap: pretty;
+}
+
+.main-nav a,
+.btn,
+.hotline-link,
+.filter-btn,
+.brand-name,
+.brand-sub,
+.unit-badge,
+.unit-code,
+.connect-time,
+.metric-value,
+.unit-price strong,
+.range-header strong,
+.floating-call {
+  white-space: nowrap;
+}
+
+.calculator-wrapper > *,
+.contact-grid > *,
+.overview-grid > *,
+.location-grid > *,
+.connect-item,
+.connect-detail {
+  min-width: 0;
+}
+
+.connectivity-list {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (max-width: 380px) {
+  .connect-item {
+    gap: 12px;
+    padding: 14px;
+  }
+  .connect-time {
+    min-width: 70px;
+    padding: 8px;
+  }
+}
+
+.section-header.center .section-title {
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Thu gọn menu sớm hơn để các mục điều hướng không bị gãy chữ */
+@media (max-width: 1180px) {
+  .main-nav {
+    position: fixed;
+    top: 70px;
+    left: 4%;
+    right: 4%;
+    background: rgba(12, 20, 18, 0.96);
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    flex-direction: column;
+    gap: 16px;
+    display: none;
+  }
+  .main-nav.open {
+    display: flex;
+  }
+  .menu-toggle {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn,
+  .btn-lg {
+    white-space: normal;
+    text-align: center;
+  }
+  .hero-cta .btn {
+    width: 100%;
+  }
 }
 
 /* Responsive */
