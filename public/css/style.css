@@ -302,12 +302,21 @@ a {
 
 .hero-title {
   font-family: var(--font-serif);
-  font-size: clamp(2.1rem, 4.8vw, 4.2rem);
+  font-size: clamp(1.9rem, 4.4vw, 4rem);
   font-weight: 600;
   line-height: 1.15;
   margin-bottom: 20px;
-  max-width: 100%;
-  text-wrap: balance;
+  max-width: none;
+}
+
+.hero-title-line {
+  display: block;
+}
+
+@media (min-width: 769px) {
+  .hero-title-line {
+    white-space: nowrap;
+  }
 }
 
 .hero-title em {
